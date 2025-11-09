@@ -1,0 +1,6 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/2e89c9b1-7ed9-40ec-bb6c-b38cd9327533/deploy-status)](https://app.netlify.com/sites/loi-cursus-webdesign/deploys)
+# LOI cursus webdesign uitwerkingen en eindopdracht
+
+[Live Demo](https://loi-cursus-webdesign.netlify.app/)
+
+![Screenshot](./assets/screenshot.jpg)
